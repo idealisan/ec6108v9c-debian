@@ -29,7 +29,7 @@ PACKAGES=(
   ca-certificates locales sudo login passwd
   openssh-server openssh-client
   busybox
-  systemd-sysv systemd udev dbus kmod systemd-timesyncd fake-hwclock
+  systemd-sysv systemd udev dbus libpam-systemd kmod systemd-timesyncd fake-hwclock
   ifupdown iproute2 isc-dhcp-client netbase net-tools iputils-ping ethtool
   wpasupplicant wireless-tools wireless-regdb firmware-realtek
   iw rfkill dnsutils netcat-openbsd

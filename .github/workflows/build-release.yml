@@ -240,6 +240,7 @@ jobs:
               * desktop: XFCE + Mesa lima/kmsro + GPU services (original image)
               * server:  no X/GPU/desktop packages; SSH/telnet/WiFi/CLI only
               * both: SSH (root / ec6108v9c - CHANGE IT), telnet on 23
+              * both: libpam-systemd - registers login sessions with systemd-logind
               * DHCP on eth0 and wlx8421f1edf583, wpasupplicant + firmware-realtek
               * lm-sensors, fbset, kbd, console-setup, full CLI toolset
 
